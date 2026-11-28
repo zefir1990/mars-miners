@@ -1,6 +1,6 @@
 # Mars Miners
 
-[**Play Online Demo**](https://demensdeum.com/demos/mars-miners/)
+[**Play Online Demo**](https://zefir1990.github.io/mars-miners/)
 
 Mars Miners is a turn-based strategy game for 4 players (Human or AI). Build stations to expand your territory, mines to gather resources, and lasers to destroy your enemies. Be the last miner standing or gather the most resources to win!
 
